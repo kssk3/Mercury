@@ -18,10 +18,10 @@ local-harness = "agent_harness.cli:main"
 [dependency-groups]
 dev = [
   "jsonschema>=4.26",
-  "mypy>=2.4.1",
+  "mypy>=2.5.0",
   "pytest>=9.2.0",
-  "ruff>=0.17.4",
-  "types-jsonschema>=4.26.0.20261006",
+  "ruff>=0.17.8",
+  "types-jsonschema>=4.26.0.20261223",
 ]
 
 [tool.hatch.build.targets.wheel]
